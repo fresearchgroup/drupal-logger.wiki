@@ -1,5 +1,3 @@
-# Clear log messages button
-
 ## Motivation
 
 The event log module should have the ability to wipe all existing event logs. Possibly behind a permission so that only privileged users are able to clear them. Typically all logs are verified which is why the module should have the ability to just get rid of the ones that are verified to remove clutter.
