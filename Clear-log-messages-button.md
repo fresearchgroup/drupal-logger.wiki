@@ -16,24 +16,25 @@ A new sub-module named event_log_delete is added in the event_log folder. The .m
 
 Details about this functions can be found at : 
 
-hook_menu : To register paths to configuration page and associate a callback form function with it. https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_menu/7.x
+* hook_menu : To register paths to configuration page and associate a callback form function with it. https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_menu/7.x
 
-hook_permission : To enable administrator to provide privileges to different users. https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_permission/7.x
+* hook_permission : To enable administrator to provide privileges to different users. https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_permission/7.x
  
 ## Issues
 
-Added Sub-Module does not appear in the same section as the event log
-No configuration option corresponding to the added sub-module
+1. Added Sub-Module does not appear in the same section as the event log
+
+2. No configuration option corresponding to the added sub-module
 
 ## Solutions to issues
 
-Add a package name and dependencies to your .info file so that your sub-module appears under the right section, which is statistics in the event_log module case. 
+1. Add a package name and dependencies to your .info file so that your sub-module appears under the right section, which is statistics in the event_log module case. 
 
-E.g : package = Statistics
+>E.g : package = Statistics
 
-dependencies[] = event_log
+>dependencies[] = event_log
 
-Add configure = admin/config/event_log_delete
+2. Add configure = admin/config/event_log_delete
 
 ## Link to git issue
 
