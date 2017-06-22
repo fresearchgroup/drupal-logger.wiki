@@ -26,19 +26,19 @@ A new sub-module named event_log_backup is added in the event_log folder. The .m
 
 Details about this functions can be found at : 
 
-hook_menu : To register paths to configuration page and associate a callback form function with it. https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_menu/7.x
+* hook_menu : To register paths to configuration page and associate a callback form function with it. https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_menu/7.x
 
-hook_permission : To enable administrator to provide privileges to different users. https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_permission/7.x
+* hook_permission : To enable administrator to provide privileges to different users. https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_permission/7.x
 
-hook_cron : Defines additional instructions to be executed when cron runs. https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_cron/7.x
+* hook_cron : Defines additional instructions to be executed when cron runs. https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_cron/7.x
 
-hook_mail : Prepare a message based on parameters; called from drupal_mail(). https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_mail/7.x
+* hook_mail : Prepare a message based on parameters; called from drupal_mail(). https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_mail/7.x
 
 Besides the above hook api functions, some user defined functions in the sub-module are:
 
-event_log_backup_read : Queries the database to fetch the events and saves to backup_#.txt
+* event_log_backup_read : Queries the database to fetch the events and saves to backup_#.txt
 
-event_log_backup_send : Mails the content of backup_#.txt using drupal_mail().
+* event_log_backup_send : Mails the content of backup_#.txt using drupal_mail().
  
  
 ## Issues
