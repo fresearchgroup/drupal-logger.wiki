@@ -1,12 +1,10 @@
 ##  _Synopsis:_
 
-1. This sub-module visualizes the event log data with three visualization charts:
+1. This sub-module visualizes the event log data with two visualization charts:
 
     * Bar Chart: This chart represents the total count of each operation in the database. X axis represents the triggering count for each operation and Y axis represents the name of each operation.
  
     * Line Graph: This graph represents the monthly trigger count of each operation. X axis represents each month, along with the year, starting from date corresponding to the timestamp of the first entry in the database. Y axis represents the triggering count for each operation for that corresponding month. 
-
-    * Pie Chart: This chart represents the usage of the website by different users where area of each sector corresponds to the number(percentage) of operations performed by a particular user in comparison to total operations. 
 
 2. This module makes use of the d3.js module of Drupal. This caters various libraries and predefined functions for the development of various SVG data visualization techniques with minimal overhead.
 
@@ -36,4 +34,3 @@ Besides the above hook api functions, some user defined functions in the sub-mod
 
 * log_data_visualization_analysis_bar: This function creates a bar chart for representing the total count of each operation in the database. Firstly, it retrieves the distinct operations from the database, then calculates their total count in the database and finally converts that data to the desired format for calling the d3_draw() function from d3 module.
 
-* log_data_visualization_analysis_pie: This function creates a  pie chart for representing the usage of the website by different users where area of each sector corresponds to the number(percentage) of operations performed by a particular user in comparison to total operations. Firstly, it retrieves the users from the ‘users’ table, then calculates the count of all operations for a particular user and finally converts that data to the desired format for calling the d3_draw() function from d3 module.
