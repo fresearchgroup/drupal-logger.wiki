@@ -12,7 +12,7 @@ Upstream link : https://www.drupal.org/node/2883592
 
 This feature enables the administrator and privileged users to create a backup file that consists of current database records.
 
-This can be done by enabling the Backup content sub-module in the modules section. Once the module is enabled, backup can be created and viewed by pressing the “View/Update and Save Backup Content” button.
+This can be done by enabling the Event Log Backup content sub-module in the modules section. Once the module is enabled, backup can be created and viewed by pressing the “View/Update and Save Backup Content” button.
 
 The backup file is created at /sites/default/files folder. Every time the “View/Update and Save Backup Content” button is clicked, a new file named backup_#.txt is created where # is a suffixed incrementing integer starting from 0.
 
