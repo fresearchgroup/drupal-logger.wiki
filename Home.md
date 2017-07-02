@@ -23,10 +23,9 @@ Namely,
 * Backup event_log database content.
 * Notify Illegal access to authorized user.
 
-Since data visualization is imperative and indispensable to business and data analytics, drupal-logger comes with four pellucid visualizations.
+Since data visualization is imperative and indispensable to business and data analytics, drupal-logger comes with three pellucid visualizations.
 Namely,
 
-* Force Directed Graph based on page ranking
 * Log Data Visualization
 * Log data Visualization User
   
