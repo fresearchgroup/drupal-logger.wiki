@@ -15,5 +15,6 @@ drupal-logger
 
 - [Log Data Visualization Analysis](https://github.com/fresearchgroup/drupal-logger/wiki/Log-Data-Visualization-Analysis)
 - [Log Data Visualization User](https://github.com/fresearchgroup/drupal-logger/wiki/Log-data-Visualization-User)
+- [Log Data Visualization Article](https://github.com/fresearchgroup/drupal-logger/wiki/Log-Data-Visualization-Article)
 
   
