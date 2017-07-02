@@ -19,4 +19,5 @@ drupal-logger
 - [Log Data Visualization Article](https://github.com/fresearchgroup/drupal-logger/wiki/Log-Data-Visualization-Article)
 - [Log Data Visualization Collab](https://github.com/fresearchgroup/drupal-logger/wiki/Log-Data-Visualization-Collab)
 
-  
+### Scope For Development
+- [Future Work](https://github.com/fresearchgroup/drupal-logger/wiki/Future-Work)  
