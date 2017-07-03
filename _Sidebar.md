@@ -10,7 +10,7 @@ drupal-logger
 - [Backup event_log database content](https://github.com/fresearchgroup/drupal-logger/wiki/Backup-event_log-database-content)
 - [Clear log messages button](https://github.com/fresearchgroup/drupal-logger/wiki/Clear-log-messages-button)
 - [Notify Illegal access to authorized user](https://github.com/fresearchgroup/drupal-logger/wiki/Notify-Illegal-access-to-authorized-user)
-- [Log Data to Cloud (Experimental)](https://github.com/fresearchgroup/drupal-logger/wiki/Log-Data-to-Cloud)
+- [Log Data to Cloud (Experimental)](https://github.com/fresearchgroup/drupal-logger/wiki/Log-Data-to-Cloud-(Experimental))
 
 ### Log Data Visualization
 
