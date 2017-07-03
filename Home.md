@@ -22,6 +22,8 @@ Namely,
 * Ability to log to a file instead of a database.
 * Backup event_log database content.
 * Notify Illegal access to authorized user.
+* Log data to Cloud (Experimental)
+
 
 Since data visualization is imperative and indispensable to business and data analytics, drupal-logger comes with three pellucid visualizations.
 Namely,
